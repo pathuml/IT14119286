@@ -1,0 +1,13 @@
+/workspace/Fup/bin/Release/net8.0/Fup.deps.json
+/workspace/Fup/bin/Release/net8.0/Fup.dll
+/workspace/Fup/bin/Release/net8.0/Fup.pdb
+/workspace/Fup/obj/Release/net8.0/Fup.csproj.AssemblyReference.cache
+/workspace/Fup/obj/Release/net8.0/Fup.GeneratedMSBuildEditorConfig.editorconfig
+/workspace/Fup/obj/Release/net8.0/Fup.AssemblyInfoInputs.cache
+/workspace/Fup/obj/Release/net8.0/Fup.AssemblyInfo.cs
+/workspace/Fup/obj/Release/net8.0/Fup.csproj.CoreCompileInputs.cache
+/workspace/Fup/obj/Release/net8.0/Fup.sourcelink.json
+/workspace/Fup/obj/Release/net8.0/Fup.dll
+/workspace/Fup/obj/Release/net8.0/refint/Fup.dll
+/workspace/Fup/obj/Release/net8.0/Fup.pdb
+/workspace/Fup/obj/Release/net8.0/ref/Fup.dll
