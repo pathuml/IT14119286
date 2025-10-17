@@ -1,0 +1,12 @@
+/workspace/PrePaidCallerTypeClient/bin/Release/net8.0/PrePaidCallerTypeClient.deps.json
+/workspace/PrePaidCallerTypeClient/bin/Release/net8.0/PrePaidCallerTypeClient.dll
+/workspace/PrePaidCallerTypeClient/bin/Release/net8.0/PrePaidCallerTypeClient.pdb
+/workspace/PrePaidCallerTypeClient/obj/Release/net8.0/PrePaidCallerTypeClient.GeneratedMSBuildEditorConfig.editorconfig
+/workspace/PrePaidCallerTypeClient/obj/Release/net8.0/PrePaidCallerTypeClient.AssemblyInfoInputs.cache
+/workspace/PrePaidCallerTypeClient/obj/Release/net8.0/PrePaidCallerTypeClient.AssemblyInfo.cs
+/workspace/PrePaidCallerTypeClient/obj/Release/net8.0/PrePaidCallerTypeClient.csproj.CoreCompileInputs.cache
+/workspace/PrePaidCallerTypeClient/obj/Release/net8.0/PrePaidCallerTypeClient.sourcelink.json
+/workspace/PrePaidCallerTypeClient/obj/Release/net8.0/PrePaidCallerTypeClient.dll
+/workspace/PrePaidCallerTypeClient/obj/Release/net8.0/refint/PrePaidCallerTypeClient.dll
+/workspace/PrePaidCallerTypeClient/obj/Release/net8.0/PrePaidCallerTypeClient.pdb
+/workspace/PrePaidCallerTypeClient/obj/Release/net8.0/ref/PrePaidCallerTypeClient.dll
